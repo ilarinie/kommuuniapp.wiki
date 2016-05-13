@@ -8,3 +8,6 @@ Käyttäjät voivat merkitä yhteiseen käyttöön tehtyjä ostoksia tai maksuja
 
 ### Todos / yhteiset tehtävät
 Käyttäjät voivat luoda omia tai yhteisiä tehtäviä, kuten vaikkapa "Osta vessapaperia". Tehtävälle voi asettaa toivotun ratkaisuajan. Tehtäviä voi ratkaista ja ratkaisuun voi liittää ratkaisuviestin. Tehtävät voi myös kategorisoida.
+
+### Telegram
+Sovellus voi lähettää tietoa kotityön ja tehtävien suorituksista sekä uusista tehtävistä ja ostoksista Telegram-kanavalle. Toimiakseen ylläpitäjän tulee luoda Telegramin työkalun avulla oma telegrambotti ja -kanava, ja asettaa ympäristömuuttujat TELEGRAM_BOT_TOKEN ja TELEGRAM_CHANNEL_ID.
