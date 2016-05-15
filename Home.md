@@ -9,4 +9,4 @@ Sovelluksen betaversio on ollut käytössä omassa kommuunissani jo muutaman kuu
 
 Sovellukseen pääsee kirjautumaan tunnuksilla "admin" ja "admin"
 
-(Linkki sovellukseen Herokussa)[https://kommuuniapp.herokuapp.com/]
+[Linkki sovellukseen Herokussa](https://kommuuniapp.herokuapp.com/)
