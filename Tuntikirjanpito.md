@@ -51,6 +51,8 @@
 + 14.5.
  3h . ominaisuuksien hiomista, muutamia lisää ja wikin tekoa
  Yhteensä: 88h
-15.5. 
++15.5. 
  6h - viime hetken korjauksia, rikkomista ja paniikkikorjauksia, esittelydataa herokuun, lopputoimenpiteitä
  Yhteensä: 94h
+
+## TOTAL: 94h
