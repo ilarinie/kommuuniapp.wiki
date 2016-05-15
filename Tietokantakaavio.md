@@ -1,1 +1,1 @@
-![tietokantakaavio](https://github.com/ilarinie/kommuuniapp/blob/master/docs/models_complete.svg)
+![tietokantakaavio](https://github.com/ilarinie/kommuuniapp/blob/master/docs/models_complete.jpg)
