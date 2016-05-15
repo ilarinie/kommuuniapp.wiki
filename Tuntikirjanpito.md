@@ -48,3 +48,9 @@
 + 13.5. 
  7h - paljon lisää testejä, jatkuva deployment herokuun, wiki
  Yhteensä: 85h
++ 14.5.
+ 3h . ominaisuuksien hiomista, muutamia lisää ja wikin tekoa
+ Yhteensä: 88h
+15.5. 
+ 6h - viime hetken korjauksia, rikkomista ja paniikkikorjauksia, esittelydataa herokuun, lopputoimenpiteitä
+ Yhteensä: 94h
