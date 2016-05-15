@@ -6,13 +6,17 @@ Kaikki toiminnot vaativat kirjatumisen, uuden käyttäjän luominen vaatii olema
 
 ## 1.1. Navigointipalkki -> List
 
-### 1.1.1 Chores - näyttää listan kaikista yhteisistä kotitöistä ja myös listan käyttäjän yksityisiksi merkkaamista. Listalta voi suorittaa kotityön ja lisätä/poistaa sen etusivulta. Kotityön nimeä klikkaamalla pääsee kotityön esittelynäkymään.
+### 1.1.1 Chores
+näyttää listan kaikista yhteisistä kotitöistä ja myös listan käyttäjän yksityisiksi merkkaamista. Listalta voi suorittaa kotityön ja lisätä/poistaa sen etusivulta. Kotityön nimeä klikkaamalla pääsee kotityön esittelynäkymään.
 
-### 1.1.2 Purchases - näyttää listan kaikista tehdyistä ostoksista, uusin ensin. Ostoksia voi tarkastella myös kategorian tai käyttäjän mukaan pudotusvalikkojen avulla.
+### 1.1.2 Purchases
+näyttää listan kaikista tehdyistä ostoksista, uusin ensin. Ostoksia voi tarkastella myös kategorian tai käyttäjän mukaan pudotusvalikkojen avulla.
 
-### 1.1.3. Todos - näyttää listan avoimista ja ratkaistuista tehtävistä. Tehtäviä tarkastella kategorian mukaan. Tehtävän nimeä klikkaamalla pääsee tehtävän esittelynäkymään.
+### 1.1.3. Todos 
+näyttää listan avoimista ja ratkaistuista tehtävistä. Tehtäviä tarkastella kategorian mukaan. Tehtävän nimeä klikkaamalla pääsee tehtävän esittelynäkymään.
 
-### 1.1.4. Activity feed - yleinen lista kotityön ja tehtävien suorituksista ja tehdyistä ostoksista, uusin ensin.
+### 1.1.4. Activity feed 
+yleinen lista kotityön ja tehtävien suorituksista ja tehdyistä ostoksista, uusin ensin.
 
 ## 1.2 Navigointipalkki -> New
 
@@ -24,13 +28,17 @@ Top Lists listaa eniten pisteitä kotitöistä saaneet käyttäjät järjestykse
 
 ## 1.4. Navigointipalkki -> Käyttäjänimi
 
-### 1.4.1. My page - listaa käyttäjän kotityötilaston
+### 1.4.1. My page 
+listaa käyttäjän kotityötilaston
 
-### 1.4.2. My todos - My refunds - näyttää käyttäjän omat tehtävät, kotityöt jne.
+### 1.4.2. My todos - My refunds 
+näyttää käyttäjän omat tehtävät, kotityöt jne.
 
-### 1.4.3. Edit Information - Antaa käyttäjälle mahdollisuuden vaihtaa muille näkyvää nimeä ja salasanaa
+### 1.4.3. Edit Information 
+Antaa käyttäjälle mahdollisuuden vaihtaa muille näkyvää nimeä ja salasanaa
 
-### 1.4.4. (Admineilla) Admin tools antaa ylläpitäjille mahdollisuuden muuttaa käyttäjien tietoja, salasanoja, lisätä käyttäjiä ja deaktivoida käyttäjiä
+### 1.4.4. (Admineilla) Admin tools 
+antaa ylläpitäjille mahdollisuuden muuttaa käyttäjien tietoja, salasanoja, lisätä käyttäjiä ja deaktivoida käyttäjiä
 
 # 2. Etusivu
 
